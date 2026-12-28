@@ -1,0 +1,5 @@
+# The zip files are release files on GitHub, only these files are in the repository
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
