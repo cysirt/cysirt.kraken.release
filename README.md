@@ -15,7 +15,7 @@ Get the [latest release](https://github.com/cysirt/cysirt.kraken.release/release
 
 ## Check a download
 
-GitHub shows the SHA-256 of each zip file on the release page. Each zip file contains the executable and a text file with its SHA-256, size, version, platform, .NET version and source commits. The release notes list the same hashes. To check an unpacked executable:
+GitHub shows the SHA-256 of each zip file on the release page. Each zip file contains the executable, a text file with its SHA-256, size, version, platform, .NET version and source commits, and `THIRD-PARTY-NOTICES.txt` with the licenses of the included libraries. The release notes list the same hashes. To check an unpacked executable:
 
 ```powershell
 Get-FileHash .\cysirt.kraken.console.exe -Algorithm SHA256
