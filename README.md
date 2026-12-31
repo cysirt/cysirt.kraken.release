@@ -8,9 +8,9 @@ Get the [latest release](https://github.com/cysirt/cysirt.kraken.release/release
 
 | File | Edition | Runs on |
 |---|---|---|
-| `cysirt.kraken.console-<version>-win-x64.zip` | Console | 64-bit Windows 10 or Windows 11 |
+| `cysirt.kraken.console-<version>-win-x64.zip` | Console | 64-bit Windows 10, Windows 11, Windows Server 2016 and later |
 | `cysirt.kraken.console-<version>-win-x86.zip` | Console | 32-bit Windows 10 |
-| `cysirt.kraken.ui-<version>-win-x64.zip` | UI | 64-bit Windows 10 or Windows 11 |
+| `cysirt.kraken.ui-<version>-win-x64.zip` | UI | 64-bit Windows 10, Windows 11, Windows Server 2016 and later |
 | `cysirt.kraken.ui-<version>-win-x86.zip` | UI | 32-bit Windows 10 |
 
 ## Check a download
